@@ -45,9 +45,15 @@
 }
 
 .author__bio {
-  margin: 0 0 0.5rem;
+  margin: 0 0 1.25rem;
   font-size: 1.05rem;
   line-height: 1.5;
+
+  // narrow columns justify into wide gaps
+  @media (min-width: 768px) {
+    text-align: justify;
+    hyphens: auto;
+  }
 }
 
 .author__meta {
