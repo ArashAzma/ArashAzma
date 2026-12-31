@@ -25,11 +25,12 @@ author:
   avatar           : "profile.jpg"
   name             : "Arash Azma"
   pronouns         : "he/him"
-  bio              : "I am a Computer Engineer (B.Sc.) at **Ferdowsi University of Mashhad (FUM)**, focused on robotics and computer vision, with research and professional experience in computer vision, large language models, speech processing and software development."
+  bio              : "I study Computer Engineering at **Ferdowsi University of Mashhad (FUM)**, with research experience in large language models, graph neural networks, reinforcement learning and computer vision, and three years of industry experience. I am interested in how learning systems can make better decisions with limited computational resources, and how this applies to autonomous robots."
   location         : "Mashhad, Iran"
   employer         : "Ferdowsi University of Mashhad"
-  education        : "top 5% of the Department of Computer Engineering, top 10% of the Faculty of Engineering"
-  gpa              : "3.9/4.0"
+  education        : "ranked 5th of 87 Computer Engineering students"
+  gpa              : "19.08/20"
+  toefl            : "6.0/6.0 (118/120)"
   uri              : # URL
   email            : "arashazma8@gmail.com"
 
@@ -194,6 +195,18 @@ exclude:
   - README
   - tmp
   - vendor
+  - AGENTS.md
+  - resume.yaml
+  - scripts
+  - markdown_generator
+  - docker-compose.yaml
+  - Arash_1-1.png
+  - Arash_1-2.png
+  - base_common-voice.png
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
+  - talkmap
 keep_files:
   - .git
   - .svn

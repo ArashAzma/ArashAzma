@@ -16,6 +16,7 @@
 
   <div class="author__content">
     <h1 class="author__name" itemprop="name">{{ author.name }}</h1>
+    {% if author.toefl %}<p class="author__edu"><strong>TOEFL iBT {{ author.toefl }}</strong></p>{% endif %}
     {% if author.bio %}<p class="author__bio" itemprop="description">{{ author.bio | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
     {% if author.gpa %}<p class="author__edu"><strong>GPA {{ author.gpa }}</strong>{% if author.education %} &middot; {{ author.education }}{% endif %}</p>{% endif %}
     {% if page.interests %}<ul class="home__tags" aria-label="Research interests">{% for tag in page.interests %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}

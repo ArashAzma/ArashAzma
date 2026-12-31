@@ -4,9 +4,10 @@ title: "Arash Azma - Robotics, Computer Vision and AI"
 layout: home
 author_profile: true
 interests:
-  - Computer vision
   - Large language models
-  - Speech processing
+  - Graph neural networks
+  - Reinforcement learning
+  - Computer vision
   - Robotics
 redirect_from:
   - /about/
@@ -21,14 +22,14 @@ redirect_from:
 {% include home-project-items.html slugs="persian-whisper-stt" %}
 <li>
 <a class="home__item-title" href="{{ site.baseurl }}/portfolio/visual-odometry/">Robotics and visual odometry</a>
-<p class="home__item-meta">Computer Vision Engineer, Robot Perception Lab &middot; Nov 2024 - present</p>
-<p class="home__item-desc">Research on robust trajectory reconstruction, supervised by Dr. Ahad Harati. I built an end-to-end visual odometry pipeline that pairs SIFT and ORB feature extraction with Perspective-n-Point (PnP) for 3D-to-2D pose tracking, benchmarked on the KITTI autonomous driving dataset. I also co-developed LUSA, a plug-and-play channel-spatial attention module for vision backbones, accepted at ICCKE 2026. Robotics is the direction I want to build my graduate research around.</p>
+<p class="home__item-meta">Robot Perception Laboratory, FUM &middot; Jul 2024 - present</p>
+<p class="home__item-desc">Research supervised by Dr. Ahad Harati. I built a stereo visual odometry pipeline in OpenCV that matches SIFT and ORB features, estimates motion with Perspective-n-Point (PnP) and RANSAC, and compares trajectories with KITTI ground truth. I also developed LUSA, a plug-and-play channel-spatial attention module for vision backbones, accepted at ICCKE 2026.</p>
 </li>
 {% include home-project-items.html slugs="persian-tts-models" %}
 <li>
-<a class="home__item-title" href="{{ site.baseurl }}/publication/2026-06-serverless-hgt-qwen/">Serverless function optimization with GNNs and LLMs</a>
-<p class="home__item-meta">Research collaboration with Dr. Saeid Abrishami, FUM &middot; 2026 - present</p>
-<p class="home__item-desc">Placing serverless cloud functions using graph neural network (HGT) embeddings that condition a Qwen3-8B LLM, trained with LoRA supervised fine-tuning and GRPO reinforcement learning against cost and latency objectives.</p>
+<a class="home__item-title" href="{{ site.baseurl }}/publication/2026-06-serverless-hgt-qwen">Serverless function placement with GNNs and LLMs</a>
+<p class="home__item-meta">Research Assistant with Dr. Saeid Abrishami, FUM &middot; Jun 2026 - present</p>
+<p class="home__item-desc">A Heterogeneous Graph Transformer passes workflow dependencies and available resources to Qwen3.5-4B as soft tokens. A three-stage pipeline with LoRA fine-tuning reaches about 96% F1 on supervised placement, followed by GRPO post-training to balance cost and latency.</p>
 </li>
 <li>
 <a class="home__item-title" href="{{ site.baseurl }}/portfolio/human-trajectory-forecasting/">Trajectory forecasting</a>
@@ -42,19 +43,14 @@ redirect_from:
 <h2 id="experience">Work experience</h2>
 <ul class="home__list">
 <li>
-<a class="home__item-title" href="https://c1tech.co/">AI R&amp;D Engineer, C1Tech Group</a>
-<p class="home__item-meta">Full-time &middot; Apr 2025 - present</p>
-<p class="home__item-desc">Built a full-stack Persian voice assistant deployed on Raspberry Pi. Used PyTorch distributed training to reduce the speech-to-text character error rate to 0.025 and optimized VibeVoice TTS. Curated a large-scale speech dataset with automated AI pipelines, and fine-tuned Qwen and Gemma LLMs to reach a 0.94 F1-score in intent detection.</p>
+<a class="home__item-title" href="https://c1tech.co/">Machine Learning Engineer, C1Tech Group</a>
+<p class="home__item-meta">Feb 2025 - present</p>
+<p class="home__item-desc">Reduced the Persian speech recognition character error rate from 28% to 2.5% by fine-tuning Whisper; the released models have over 5,000 downloads on Hugging Face. Built a semi-supervised annotation pipeline, fine-tuned Qwen and Gemma for intent detection (0.94 F1) and slot filling, and deployed an end-to-end voice assistant.</p>
 </li>
 <li>
-<span class="home__item-title">Computer Vision Engineer, Robot Perception Lab</span>
-<p class="home__item-meta">Part-time &middot; Mashhad, Iran (remote) &middot; Nov 2024 - present</p>
-<p class="home__item-desc">Worked in a computer vision lab specializing in visual odometry, implementing algorithms for motion estimation, pose recovery and 3D trajectory reconstruction from image sequences. Co-authored LUSA, a plug-and-play convolutional attention module for vision backbones, accepted at ICCKE 2026.</p>
-</li>
-<li>
-<span class="home__item-title">React Native Developer, Gap Messenger</span>
-<p class="home__item-meta">Full-time &middot; Hybrid &middot; Sep 2023 - Sep 2024</p>
-<p class="home__item-desc">Contributed to the development and software design of a high-performance, Twitter-like microblogging platform using React Native, serving 100,000+ active users.</p>
+<span class="home__item-title">React Native Developer, GAP Company</span>
+<p class="home__item-meta">Sep 2023 - Sep 2024</p>
+<p class="home__item-desc">Developed and scaled a React Native social media platform serving over 100,000 users. Earned a full-time position after a three-month internship.</p>
 </li>
 </ul>
 </section>
@@ -65,8 +61,9 @@ redirect_from:
 
 ## At a glance
 
-* **Education:** B.Sc. in Computer Engineering, Ferdowsi University of Mashhad - GPA 3.9/4.0, top 5% of department, selected member of Iran's National Elites Foundation (INEF).
-* **Skills:** PyTorch, PyTorch Lightning, Hugging Face Transformers, PEFT (LoRA), LangChain, vLLM, reinforcement learning, computer vision, STT/TTS, GNNs, Python, C++, React Native, Docker, multi-GPU training pipelines.
+* **English:** TOEFL iBT: {{ site.author.toefl }}
+* **Education:** B.Sc. in Computer Engineering, Ferdowsi University of Mashhad (Sep 2022 - Feb 2027) - GPA 19.08/20, ranked 5th of 87, selected member of the National Elites Foundation (INEF).
+* **Skills:** PyTorch, TensorFlow, Hugging Face Transformers, PEFT, DeepSpeed, vLLM, ONNX Runtime, LangChain, OpenCV, ROS 2, Python, C++, C, FastAPI, React Native, Docker.
 
 My full [CV]({{ site.baseurl }}/files/ArashAzma_CV.pdf) is available as a PDF.
 
